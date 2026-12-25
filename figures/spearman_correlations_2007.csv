@@ -1,0 +1,4 @@
+,gdp_per_capita_gapminder,life_expectancy_years,urban_population_pct
+gdp_per_capita_gapminder,1.0,0.8551267192932585,0.8014817147382185
+life_expectancy_years,0.8551267192932585,1.0,0.7497179144105917
+urban_population_pct,0.8014817147382185,0.7497179144105917,1.0
